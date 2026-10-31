@@ -58,9 +58,9 @@ Datos, descripción y tallas tomados de la página de cada producto en bicicentr
 
 | Modelo | Bicicentro | En el catálogo |
 |---|---|---|
-| Scott Contrail 20 (2027) (Gris, verde o rosado) | RD$59,000.00 | RD$59,000 |
-| Scott Contrail 20 aro 27.5 (Negra · talla XS) | RD$59,000.00 | RD$59,000 |
-| Scott Contrail 20 aro 29 (Negra) | RD$59,000.00 | RD$59,000 |
+| Scott Contrail 20 (2027) (Gris, verde o rosado) | RD$59,000.00 | RD$59,990 |
+| Scott Contrail 20 aro 27.5 (Negra · talla XS) | RD$59,000.00 | RD$59,990 |
+| Scott Contrail 20 aro 29 (Negra) | RD$59,000.00 | RD$59,990 |
 | Scott Scale 50 (2027) (Negro) | RD$108,000.00 | RD$108,000 |
 | Scott Scale 20 Carbono (2027) (Negro) | RD$165,000.00 | RD$165,000 |
 | Scott Scale 920 (Negra o blanca) | RD$155,000.00 | RD$155,000 |
@@ -132,3 +132,5 @@ Datos, descripción y tallas tomados de la página de cada producto en bicicentr
 10. Megamo (Reason y Flame) y Solace Gravel 20 están como E-Bike porque así los clasifica Bicicentro.
 11. Fuera del catálogo: Scale 910 (la página no existe) y Spark 940 Carbon (agotada y sin precio).
 12. Scott Contessa 24: la página de Bicicentro no indica color ni aro; el «24» sale del nombre y el color se omite (la foto es turquesa).
+
+Precio de venta de las tres variantes Scott Contrail 20 actualizado a RD$59,990 por Bike Café el 31 de octubre de 2026; los precios de Bicicentro se conservan como referencia de origen.
